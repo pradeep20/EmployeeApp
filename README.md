@@ -1,4 +1,4 @@
-# Employee Management CRUD API (.NET + JWT)
+# Employee Management CRUD API
 
 A RESTful Web API built with **.NET** for managing employee records, secured using **JSON Web Token (JWT)** authentication and authorization.
 
@@ -15,6 +15,6 @@ A RESTful Web API built with **.NET** for managing employee records, secured usi
 
 * **Framework:** .NET 8 (ASP.NET Core Web API)
 * **ORM:** Entity Framework Core
-* **Database:** SQL Server (or SQLite / PostgreSQL)
+* **Database:** SQL Server
 * **Authentication:** Microsoft.AspNetCore.Authentication.JwtBearer
 * **Documentation:** Swashbuckle (Swagger UI)
